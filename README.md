@@ -6,7 +6,7 @@ numbers, choose **Add**, **Subtract**, **Multiply**, or **Divide**, then click
 
 ## Requirements
 
-- Node.js 22.12+ (22.x) or Node.js 24+
+- Node.js 24.x (recommended), 22.13+ (22.x), or 26+
 - npm
 
 ## Run locally
